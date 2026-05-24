@@ -1,0 +1,71 @@
+.section {
+  padding: 120px 0;
+  background-color: var(--color-bg-white);
+  border-top: 1px solid var(--color-border);
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+}
+
+@media (min-width: 992px) {
+  .container {
+    grid-template-columns: 4fr 5fr;
+    gap: 80px;
+    align-items: start;
+  }
+}
+
+.leftColumn {
+  padding-right: 40px;
+  border-right: 1px solid var(--color-border);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  color: var(--color-primary);
+  margin-bottom: 32px;
+  line-height: 1.1;
+}
+
+.description {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+}
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.trustPoint {
+  padding: 32px 0;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.trustPoint:first-child {
+  padding-top: 0;
+}
+
+.trustPoint:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.pointIcon {
+  color: var(--color-secondary);
+  flex-shrink: 0;
+}
+
+.pointText {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-primary);
+}
