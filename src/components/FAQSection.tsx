@@ -7,11 +7,11 @@ import styles from "./FAQSection.module.css";
 const faqs = [
   {
     question: "What are the clinic timings?",
-    answer: "We are open Monday through Saturday from 10:00 AM to 12:30 PM, and from 6:00 PM to 9:00 PM. We are closed on Sundays."
+    answer: "Please call +91 94879 31539 to confirm appointment timings."
   },
   {
     question: "How can I book an appointment?",
-    answer: "You can book an appointment by calling us at +91 97873 26844 or messaging us on WhatsApp during our operating hours."
+    answer: "You can book an appointment by calling us at +91 94879 31539 or messaging us on WhatsApp."
   },
   {
     question: "Do you perform cataract surgeries?",
@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: "Where are you located?",
-    answer: "Our clinic is located at No. 14, Perumal Kovil Street, Villianur, Puducherry - 605110."
+    answer: "Our clinic is located at Shop No. 39, Villianur Main Road, Near Indira Gandhi Statue, Ellaipillaichavadi, Natesan Nagar, Puducherry – 605005."
   }
 ];
 

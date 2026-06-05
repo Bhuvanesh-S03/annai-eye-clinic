@@ -9,9 +9,9 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={`container ${styles.container}`}>
         <div className={styles.brand}>
-          <div className={styles.logo}>Annai Eye Care</div>
+          <div className={styles.logo}>Arthur Eye Clinic</div>
           <p className={styles.brandDesc}>
-            Providing precision eye care and compassionate service to families in Villianur and Puducherry.
+            Providing precision eye care and compassionate service to families in Natesan Nagar and Puducherry.
           </p>
         </div>
 
@@ -29,18 +29,18 @@ export default function Footer() {
           <h3 className={styles.columnTitle}>Contact</h3>
           <ul className={styles.linkList}>
             <li>
-              <a href="tel:+919787326844" className={styles.linkItem}>
-                <Phone size={16} /> +91 97873 26844
+              <a href="tel:+919487931539" className={styles.linkItem}>
+                <Phone size={16} /> +91 94879 31539
               </a>
             </li>
             <li>
-              <a href="https://wa.me/919787326844" target="_blank" rel="noopener noreferrer" className={styles.linkItem}>
+              <a href="https://wa.me/919487931539" target="_blank" rel="noopener noreferrer" className={styles.linkItem}>
                 <MessageCircle size={16} /> WhatsApp Us
               </a>
             </li>
             <li>
               <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" className={styles.linkItem}>
-                <MapPin size={16} /> No 14, Perumal Kovil St, Villianur
+                <MapPin size={16} /> Shop No. 39, Villianur Main Road, Puducherry - 605005
               </a>
             </li>
           </ul>
@@ -52,9 +52,7 @@ export default function Footer() {
             <li className={styles.linkItem}>
               <Clock size={16} />
               <span>
-                Mon - Sat<br />
-                10:00 AM - 12:30 PM<br />
-                6:00 PM - 9:00 PM
+                Call to confirm appointment timings.
               </span>
             </li>
           </ul>
@@ -64,7 +62,7 @@ export default function Footer() {
       <div className="container">
         <div className={styles.bottomBar}>
           <p className={styles.copyright}>
-            © {new Date().getFullYear()} Annai Eye Care Clinic. All rights reserved.
+            © {new Date().getFullYear()} Arthur Eye Clinic. All rights reserved.
           </p>
         </div>
       </div>

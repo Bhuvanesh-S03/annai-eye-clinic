@@ -15,7 +15,7 @@ export default function AppointmentSection() {
                 <span className="text-teal-200">begins here.</span>
               </h2>
               <p className="mb-10 max-w-md text-[15px] leading-8 text-slate-300">
-                Book your consultation today and experience the warmth and precision of elite eye care in Villianur.
+                Book your consultation today and experience the warmth and precision of elite eye care in Puducherry.
               </p>
 
               <div className="space-y-7">
@@ -25,7 +25,7 @@ export default function AppointmentSection() {
                   </div>
                   <div>
                     <h4 className="mb-1 text-lg font-bold">Visit Us</h4>
-                    <p className="text-sm leading-7 text-slate-300">14, Vannia Perumal Koil Street,<br />Villianur, Puducherry - 605110</p>
+                    <p className="text-sm leading-7 text-slate-300">Shop No. 39, Villianur Main Road,<br />Near Indira Gandhi Statue, Ellaipillaichavadi, Natesan Nagar,<br />Puducherry - 605005</p>
                   </div>
                 </div>
 
@@ -35,7 +35,7 @@ export default function AppointmentSection() {
                   </div>
                   <div>
                     <h4 className="mb-1 text-lg font-bold">Call Us Directly</h4>
-                    <p className="text-sm leading-7 text-slate-300">+91 97873 26844</p>
+                    <p className="text-sm leading-7 text-slate-300">+91 94879 31539</p>
                   </div>
                 </div>
 
@@ -45,7 +45,7 @@ export default function AppointmentSection() {
                   </div>
                   <div>
                     <h4 className="mb-1 text-lg font-bold">Clinic Hours</h4>
-                    <p className="text-sm leading-7 text-slate-300">Mon - Sat: 10:00 AM - 12:30 PM & 6:00 PM - 9:00 PM</p>
+                    <p className="text-sm leading-7 text-slate-300">Call to confirm appointment timings.</p>
                   </div>
                 </div>
               </div>
@@ -69,12 +69,13 @@ export default function AppointmentSection() {
                 <div className="space-y-2">
                   <label className="text-[13px] font-semibold text-clinic-text-muted">Reason for visit</label>
                   <select className="w-full appearance-none rounded-xl border border-slate-200 bg-[#f7fbfb] px-4 py-3.5 text-sm text-[#0b1f33] transition-all focus:border-accent-primary">
-                    <option>General Eye Checkup</option>
-                    <option>Cataract Consultation</option>
-                    <option>LASIK Evaluation</option>
-                    <option>Retina Issue</option>
-                    <option>Pediatric Checkup</option>
-                    <option>Other</option>
+                    <option>Comprehensive Eye Examination</option>
+                    <option>Cataract Surgery Consultation</option>
+                    <option>Glaucoma Screening</option>
+                    <option>Diabetic Eye Check-up</option>
+                    <option>Vision Testing & Spectacle Prescription</option>
+                    <option>Pediatric Eye Care</option>
+                    <option>Other Service</option>
                   </select>
                 </div>
 

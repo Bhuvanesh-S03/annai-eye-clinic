@@ -18,7 +18,7 @@ export default function Hero() {
       <div className={`container ${styles.container}`}>
         <div className={`${styles.content} animate-fade-up`}>
           <div className={styles.trustLabel}>
-            Villianur, Puducherry
+            Natesan Nagar, Puducherry
           </div>
           
           <h1 className={styles.title}>
@@ -34,8 +34,8 @@ export default function Hero() {
             <Link href="#appointment" className={styles.primaryButton}>
               Book Consultation <ArrowRight size={18} />
             </Link>
-            <a href="tel:+919787326844" className={styles.secondaryButton}>
-              +91 97873 26844
+            <a href="tel:+919487931539" className={styles.secondaryButton}>
+              +91 94879 31539
             </a>
           </div>
 

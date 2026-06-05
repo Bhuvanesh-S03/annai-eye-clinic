@@ -36,7 +36,7 @@ export default function Facilities() {
             Hospital-grade diagnostics, close to home.
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-clinic-text-muted">
-            You do not need to travel far for top-tier eye care. We bring the latest diagnostic and surgical technology right here to Villianur.
+            You do not need to travel far for top-tier eye care. We bring the latest diagnostic and surgical technology right here to Puducherry.
           </p>
         </div>
 

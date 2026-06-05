@@ -30,7 +30,7 @@ export default function Philosophy() {
           </h2>
           
           <p className="text-lg md:text-xl text-white/80 font-sans font-light leading-relaxed">
-            While we invest heavily in advanced ophthalmic technology, our true strength lies in how we treat our patients. At Annai Eye Care Clinic, every diagnosis is delivered with empathy, and every treatment is performed with a gentle touch.
+            While we invest heavily in advanced ophthalmic technology, our true strength lies in how we treat our patients. At Arthur Eye Clinic, every diagnosis is delivered with empathy, and every treatment is performed with a gentle touch.
           </p>
 
           <div className="flex items-center gap-6 pt-4">

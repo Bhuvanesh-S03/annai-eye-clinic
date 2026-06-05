@@ -18,7 +18,7 @@ export default function Navbar() {
       <div className={styles.navContainer}>
         <Link href="/" className={styles.logo}>
           <div className={styles.logoIcon}>A</div>
-          <span className={styles.logoText}>Annai Eye Care</span>
+          <span className={styles.logoText}>Arthur Eye Clinic</span>
         </Link>
         
         <nav className={styles.navLinks}>

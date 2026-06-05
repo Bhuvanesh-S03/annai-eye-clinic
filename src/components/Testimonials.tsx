@@ -9,7 +9,7 @@ const testimonials = [
     detail: "Patient's Son"
   },
   {
-    quote: "I've been visiting Annai Eye Clinic for my diabetic retinopathy checks. The facility is spotless, the equipment is modern, and the entire team makes you feel completely at ease.",
+    quote: "I've been visiting Arthur Eye Clinic for my diabetic retinopathy checks. The facility is spotless, the equipment is modern, and the entire team makes you feel completely at ease.",
     name: "Lakshmi Narayanan",
     detail: "Patient since 2018"
   },

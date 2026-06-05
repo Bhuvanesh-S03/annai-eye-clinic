@@ -1,45 +1,81 @@
 "use client";
 
-import { Eye, Stethoscope, Droplets, Baby, Activity, Monitor } from "lucide-react";
+import { Eye, Stethoscope, Baby, Activity, Glasses, ShieldAlert, Sparkles, Droplet, Heart, ClipboardList, CalendarDays } from "lucide-react";
 import Link from "next/link";
 import styles from "./Services.module.css";
 
 const services = [
   {
-    id: "cataract",
-    title: "Cataract Surgery",
-    description: "Advanced, minimally invasive cataract removal with premium intraocular lens implantation for clear vision.",
-    icon: Eye,
+    id: "comprehensive-exam",
+    title: "Comprehensive Eye Examination",
+    description: "Precise diagnostic assessments for overall visual health and early detection of eye conditions.",
+    icon: ClipboardList,
   },
   {
-    id: "vision",
-    title: "Vision Testing",
-    description: "Comprehensive eye examinations using state-of-the-art diagnostic equipment for accurate prescriptions.",
+    id: "cataract-evaluation",
+    title: "Cataract Evaluation",
+    description: "Detailed lens examinations to evaluate clouding, opacity, and vision impairment levels.",
+    icon: ShieldAlert,
+  },
+  {
+    id: "cataract-consultation",
+    title: "Cataract Surgery Consultation",
+    description: "Expert guidance on modern, micro-incision stitch-free surgical procedures and premium lens options.",
     icon: Stethoscope,
   },
   {
-    id: "glaucoma",
-    title: "Glaucoma Care",
-    description: "Early detection and management of glaucoma to prevent vision loss and preserve optic nerve health.",
-    icon: Droplets,
-  },
-  {
-    id: "pediatric",
-    title: "Pediatric Eye Care",
-    description: "Gentle and specialized vision care for children, addressing early developmental eye conditions.",
-    icon: Baby,
-  },
-  {
-    id: "diabetic",
-    title: "Diabetic Eye Screening",
-    description: "Crucial retinal evaluations for diabetic patients to prevent and manage diabetic retinopathy.",
+    id: "glaucoma-screening",
+    title: "Glaucoma Screening",
+    description: "Intraocular pressure checks and optic nerve imaging to catch glaucoma early and prevent vision loss.",
     icon: Activity,
   },
   {
-    id: "computer-vision",
-    title: "Computer Vision Syndrome",
-    description: "Targeted treatments for digital eye strain, dry eyes, and fatigue caused by prolonged screen time.",
-    icon: Monitor,
+    id: "diabetic-checkup",
+    title: "Diabetic Eye Check-up",
+    description: "Thorough dilated retinal examinations to detect and manage signs of diabetic retinopathy.",
+    icon: Eye,
+  },
+  {
+    id: "vision-testing",
+    title: "Vision Testing",
+    description: "Advanced computerized refraction testing to evaluate visual clarity at all distances.",
+    icon: Eye,
+  },
+  {
+    id: "spectacle-prescription",
+    title: "Spectacle Prescription",
+    description: "Accurate diagnosis of refractive errors to prescribe optimal lenses for glasses or contact lenses.",
+    icon: Glasses,
+  },
+  {
+    id: "infection-treatment",
+    title: "Eye Infection Treatment",
+    description: "Prompt medical care and treatment for conjunctivitis, allergies, and painful inflammatory conditions.",
+    icon: Sparkles,
+  },
+  {
+    id: "dry-eye",
+    title: "Dry Eye Treatment",
+    description: "Therapeutic plans to stimulate natural tear production and relieve chronic dryness or irritation.",
+    icon: Droplet,
+  },
+  {
+    id: "senior-citizen",
+    title: "Senior Citizen Eye Care",
+    description: "Tailored screening and therapy plans focused on age-related macular degeneration and presbyopia.",
+    icon: Heart,
+  },
+  {
+    id: "pediatric-care",
+    title: "Pediatric Eye Care",
+    description: "Gentle, specialized vision assessments for kids to address lazy eye, squinting, or alignment issues.",
+    icon: Baby,
+  },
+  {
+    id: "routine-checkup",
+    title: "Routine Eye Health Check-ups",
+    description: "Periodic preventative check-ups for individuals of all ages to maintain lifetime clear vision.",
+    icon: CalendarDays,
   },
 ];
 

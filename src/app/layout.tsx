@@ -8,19 +8,19 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Annai Eye Clinic | Best Eye Doctor & Hospital in Villianur, Puducherry",
-  description: "Annai Eye Clinic offers world-class eye care facilities and advanced treatments in Villianur, Puducherry. Led by top eye specialist Dr. S. Suganthi Prabakar.",
-  keywords: ["Annai Eye Clinic", "Annai Eye Clinic Villianur", "Best Eye Clinic in Villianur", "Eye Doctor in Villianur", "Eye Hospital in Villianur", "Eye Specialist in Puducherry", "Dr. S. Suganthi Prabakar", "Eye Care Villianur"],
+  title: "Arthur Eye Clinic | Best Eye Doctor & Hospital in Puducherry",
+  description: "Arthur Eye Clinic offers world-class eye care facilities and advanced treatments in Puducherry. Led by top eye specialist Dr. S. Suganthi Prabakar.",
+  keywords: ["Arthur Eye Clinic", "Arthur Eye Hospital", "Best Eye Clinic in Puducherry", "Eye Doctor in Puducherry", "Eye Hospital in Puducherry", "Eye Specialist in Puducherry", "Dr. S. Suganthi Prabakar", "Eye Care Puducherry"],
   openGraph: {
-    title: "Annai Eye Clinic | Best Eye Doctor in Villianur",
-    description: "World-class eye care facilities and advanced treatments in Villianur & Puducherry.",
-    url: "https://annaieyeclinic.in", // Replace with actual domain when deployed
-    siteName: "Annai Eye Clinic",
+    title: "Arthur Eye Clinic | Best Eye Doctor in Puducherry",
+    description: "World-class eye care facilities and advanced treatments in Puducherry.",
+    url: "https://arthureyeclinic.com", // Replace with actual domain when deployed
+    siteName: "Arthur Eye Clinic",
     locale: "en_IN",
     type: "website",
   },
   alternates: {
-    canonical: "https://annaieyeclinic.in", // Replace with actual domain when deployed
+    canonical: "https://arthureyeclinic.com", // Replace with actual domain when deployed
   },
   robots: {
     index: true,
@@ -38,34 +38,34 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MedicalClinic",
-  "name": "Annai Eye Clinic",
-  "url": "https://annaieyeclinic.in",
-  "telephone": "+919787326844",
+  "name": "Arthur Eye Clinic",
+  "url": "https://arthureyeclinic.com",
+  "telephone": "+919487931539",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 14, Perumal Kovil Street",
-    "addressLocality": "Villianur",
+    "streetAddress": "Shop No. 39, Villianur Main Road, Near Indira Gandhi Statue, Ellaipillaichavadi, Natesan Nagar",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
-    "postalCode": "605110",
+    "postalCode": "605005",
     "addressCountry": "IN"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 11.9038,
-    "longitude": 79.7562
+    "latitude": 11.9304,
+    "longitude": 79.8037
   },
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "10:00",
+      "opens": "09:30",
       "closes": "12:30"
     },
     {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "18:00",
-      "closes": "21:00"
+      "opens": "17:30",
+      "closes": "19:30"
     }
   ],
   "medicalSpecialty": "Optometry"

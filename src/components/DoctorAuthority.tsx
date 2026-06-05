@@ -24,7 +24,7 @@ export default function DoctorAuthority() {
           <p className={styles.bio}>
             A leading voice in ophthalmology with over two decades of clinical excellence. 
             Dr. Suganthi Prabakar combines advanced surgical precision with a deeply empathetic 
-            approach to patient care, ensuring world-class treatments right here in Villianur.
+            approach to patient care, ensuring world-class treatments right here in Puducherry.
           </p>
 
           <div className={styles.detailsGrid}>
