@@ -15,6 +15,18 @@ const trustIndicators = [
 export default function Hero() {
   return (
     <section className={styles.hero}>
+      <div className={styles.heroBackground}>
+        <Image
+          src="/hero_background.png"
+          alt="Arthur Eye Clinic Hero Background"
+          fill
+          priority
+          className={styles.backgroundImage}
+          sizes="100vw"
+        />
+        <div className={styles.overlay}></div>
+      </div>
+
       <div className={`container ${styles.container}`}>
         <div className={`${styles.content} animate-fade-up`}>
           <div className={styles.trustLabel}>
@@ -22,7 +34,7 @@ export default function Hero() {
           </div>
           
           <h1 className={styles.title}>
-            Clearer vision.
+            Clearer vision. <br className={styles.breakMobile} />
             Compassionate care.
           </h1>
           
@@ -46,17 +58,6 @@ export default function Hero() {
               </div>
             ))}
           </div>
-        </div>
-
-        <div className={`${styles.imageWrapper} animate-fade-up`} style={{ animationDelay: "0.2s" }}>
-          <Image
-            src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2000&auto=format&fit=crop"
-            alt="Doctor interacting with a patient in a modern eye clinic"
-            fill
-            priority
-            className={styles.image}
-            sizes="(max-width: 768px) 100vw, 50vw"
-          />
         </div>
       </div>
     </section>

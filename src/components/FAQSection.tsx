@@ -7,15 +7,15 @@ import styles from "./FAQSection.module.css";
 const faqs = [
   {
     question: "What are the clinic timings?",
-    answer: "Please call +91 94879 31539 to confirm appointment timings."
+    answer: "Our clinic is open from 10:00 AM to 8:00 PM every day from Monday to Saturday."
   },
   {
     question: "How can I book an appointment?",
-    answer: "You can book an appointment by calling us at +91 94879 31539 or messaging us on WhatsApp."
+    answer: "You can easily book an appointment by calling our reception desk, sending us a message on WhatsApp, or visiting the clinic directly during working hours."
   },
   {
     question: "Do you perform cataract surgeries?",
-    answer: "Yes, Dr. Suganthi Prabakar specializes in advanced, micro-incision cataract surgeries using premium intraocular lenses for faster recovery."
+    answer: "Yes, our lead ophthalmologist specializes in advanced, micro-incision cataract surgeries using premium intraocular lenses for faster and safer recovery."
   },
   {
     question: "Where are you located?",

@@ -37,14 +37,14 @@ export default function Philosophy() {
             <div className="flex-shrink-0">
               <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-[#e3d5ca]">
                 <img 
-                  src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
-                  alt="Dr. S. Suganthi Prabakar" 
+                  src="/doctor_placeholder.png" 
+                  alt="Dr. Dinu Kumar Arthur" 
                   className="w-full h-full object-cover object-top"
                 />
               </div>
             </div>
             <div>
-              <p className="font-serif text-xl font-medium">Dr. S. Suganthi Prabakar</p>
+              <p className="font-serif text-xl font-medium">Dr. Dinu Kumar Arthur</p>
               <p className="font-sans text-sm text-[#e3d5ca]">Chief Ophthalmologist</p>
             </div>
           </div>

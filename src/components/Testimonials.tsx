@@ -4,7 +4,7 @@ import styles from "./Testimonials.module.css";
 
 const testimonials = [
   {
-    quote: "The care and attention given to my father during his cataract surgery was exceptional. Dr. Suganthi explained every step clearly, and the recovery was exactly as promised.",
+    quote: "The care and attention given to my father during his cataract surgery was exceptional. Dr. Dinu Kumar Arthur explained every step clearly, and the recovery was exactly as promised.",
     name: "Ramesh Kannan",
     detail: "Patient's Son"
   },

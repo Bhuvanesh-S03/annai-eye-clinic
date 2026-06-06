@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { Menu } from "lucide-react";
 import styles from "./Navbar.module.css";
 
@@ -17,7 +18,9 @@ export default function Navbar() {
     <header className={styles.header}>
       <div className={styles.navContainer}>
         <Link href="/" className={styles.logo}>
-          <div className={styles.logoIcon}>A</div>
+          <div className={styles.logoIcon}>
+            <Image src="/eye_logo.jpg" alt="Arthur Eye Clinic Logo" width={32} height={32} className="rounded-md" />
+          </div>
           <span className={styles.logoText}>Arthur Eye Clinic</span>
         </Link>
         
